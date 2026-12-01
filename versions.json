@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-29T22:32:28.921Z",
+  "updatedAt": "2026-12-01T14:22:56.992Z",
   "desktop": {
-    "version": "1.1.7",
+    "version": "1.1.8",
     "files": [
       "desktop/DTAP.exe",
-      "desktop/DTAP-1.1.7-windows.exe"
+      "desktop/DTAP-1.1.8-windows.exe"
     ]
   },
   "mobile": {
