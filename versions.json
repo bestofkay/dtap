@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-02T18:33:57.219Z",
+  "updatedAt": "2026-12-02T21:21:17.849Z",
   "desktop": {
-    "version": "1.2.0",
+    "version": "1.2.1",
     "files": [
       "desktop/DTAP.exe",
-      "desktop/DTAP-1.2.0-windows.exe"
+      "desktop/DTAP-1.2.1-windows.exe"
     ]
   },
   "mobile": {
-    "version": "1.3.4",
+    "version": "1.3.5",
     "files": [
       "mobile/DTAP.apk",
-      "mobile/DTAP-1.3.4.apk",
+      "mobile/DTAP-1.3.5.apk",
       "mobile/DTAP-32bit.apk",
-      "mobile/DTAP-1.3.4-32bit.apk"
+      "mobile/DTAP-1.3.5-32bit.apk"
     ]
   }
 }
